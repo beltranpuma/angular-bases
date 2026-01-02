@@ -1,0 +1,9 @@
+<h1 class="title">Counter</h1>
+<p class="counter">{{ couter }}</p>
+<p class="counter">{{ couterSignal() }}</p>
+
+<div class="buttons">
+  <button class="btn inc" (click)="incrementValue(1)">Incrementar</button>
+  <button class="btn dec" (click)="decrementValue(1)">Decrementar</button>
+  <button class="btn reset" (click)="resetValue(0)">Reset</button>
+</div>

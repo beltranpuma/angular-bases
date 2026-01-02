@@ -1,0 +1,42 @@
+
+<section class="row g-4 pt-5">
+  <!-- Formulario -->
+  <div class="col-12 col-md-6">
+    <div class="card">
+      <div class="card-body">
+        <h3 class="card-title">Agregar</h3>
+
+        <input
+          type="text"
+          class="form-control mb-2"
+          placeholder="Nombre"
+        />
+
+        <input
+          type="number"
+          class="form-control mb-3"
+          placeholder="Poder"
+        />
+
+        <button class="btn btn-primary w-100">
+          Agregar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Listado -->
+  <div class="col-12 col-md-6">
+    <div class="card">
+      <div class="card-body">
+        <h3 class="card-title">Listado</h3>
+
+        <ol class="list-group list-group-numbered">
+            @for (item of characters(); track item.id) {
+          <li class="list-group-item"><span>{{ item.name }} - {{ item.power }}</span></li>
+            }
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
